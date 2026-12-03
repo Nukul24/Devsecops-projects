@@ -1,36 +1,31 @@
+# DevSecOps Projects 🔐
 
-# DevSecOps Projects
+This repository is where I practice and build small projects related to DevSecOps.
 
-Welcome to my DevSecOps learning and project portfolio.
+I'm learning how security fits into the software development process, from writing code to building and deploying applications.
 
-This repository contains hands-on projects and practical labs focused on integrating security into the software development lifecycle.
+## What I'm Learning
 
-## Learning Focus
 - DevSecOps Fundamentals
-- CI/CD Pipeline Security
-- Docker Security
-- Container Security
+- GitHub Actions & CI/CD
+- Docker and Container Security
 - Dependency Scanning
+- Linux & Python
 - Security Automation
+
+## Hands-on Practice
+
+- Building CI/CD pipelines using GitHub Actions
+- Scanning project dependencies for vulnerabilities
+- Exploring Docker security
+- Adding security checks to development workflows
+
+## Tools
+
+- Git & GitHub
 - GitHub Actions
-
-## Projects
-Projects will be added here as I build and complete them.
-
-## Practical Labs
-- GitHub Actions Labs
-- CI/CD Security Labs
-- Container Security Labs
-- Dependency Scanning Labs
-
-## Tools & Technologies
-- Git and GitHub
 - Docker
-- GitHub Actions
 - Linux
 - Python
 - Security Scanning Tools
-
-## Goal
-To learn how to identify security risks and integrate security practices into CI/CD pipelines.
 
